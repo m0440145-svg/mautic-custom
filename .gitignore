@@ -143,4 +143,6 @@ tests/**/*.sql
 !/themes/blank.png
 !/themes/blank-big.png
 
-/translations
+/translations/*
+!/translations/ar/
+!/translations/ar/**
