@@ -270,7 +270,7 @@ return [
         'db_password'                     => '',
         'db_table_prefix'                 => '',
         'db_host_ro'                      => null,
-        'locale'                          => 'en_US',
+        'locale'                          => 'ar',
         'secret_key'                      => 'temp',
         'dev_hosts'                       => [],
         'trusted_hosts'                   => [],
